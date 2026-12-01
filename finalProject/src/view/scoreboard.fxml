@@ -1,27 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="-1.0" prefWidth="-1.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="-1.0" prefWidth="-1.0" styleClass="bg" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
    <center>
       <HBox prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
          <children>
-            <VBox prefHeight="-1.0" prefWidth="-1.0">
+            <VBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0">
                <children>
-                  <Label text="Home" />
-                  <Label fx:id="SBHomeLabel" text="-" />
-                  <Label fx:id="SBHomeScore" text="0" />
+                  <Label styleClass="role-label" text="Home" />
+                  <Label fx:id="SBHomeLabel" styleClass="team-name" text="-" />
+                  <Label fx:id="SBHomeScore" styleClass="score-value" text="0" />
                </children>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <padding>
+                  <Insets right="10.0" />
+               </padding>
             </VBox>
-            <VBox prefHeight="-1.0" prefWidth="-1.0">
+            <VBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0">
                <children>
-                  <Label text="Guest" />
-                  <Label fx:id="SBAwayLabel" text="-" />
-                  <Label fx:id="SBAwayScore" text="0" />
+                  <Label styleClass="role-label" text="Guest" />
+                  <Label fx:id="SBAwayLabel" alignment="CENTER" styleClass="team-name" text="-" />
+                  <Label fx:id="SBAwayScore" styleClass="score-value" text="0" />
                </children>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <padding>
+                  <Insets left="10.0" />
+               </padding>
             </VBox>
          </children>
       </HBox>
