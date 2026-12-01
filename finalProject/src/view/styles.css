@@ -10,9 +10,12 @@
     -fx-border-radius: 10px;
     -fx-background-radius: 10px;
 }
+.op-button:hover, .op-button:focused {
+    -fx-background-color: darkgrey;
+}
 .op-spinner {
     -fx-font-size: 18px;
-    -fx-background-color: clear;
+    -fx-background-color: transparent;
 }
 .op-spinner > .text-field,
 .op-spinner > .increment-arrow-button,
@@ -22,6 +25,12 @@
     -fx-border-radius: 5px;
     -fx-background-insets: 0;
     -fx-background-radius: 5px;
+}
+.op-spinner > .increment-arrow-button:hover,
+.op-spinner > .decrement-arrow-button:hover,
+.op-spinner > .increment-arrow-button:focused,
+.op-spinner > .decrement-arrow-button:focused {
+    -fx-background-color: darkgrey;
 }
 .op-text-field {
     -fx-font-size: 18px;

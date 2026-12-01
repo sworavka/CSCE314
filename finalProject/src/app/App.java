@@ -71,8 +71,8 @@ public class App extends Application {
         SBHomeScore.textProperty().bind(homeScore.textProperty());
         SBAwayScore.textProperty().bind(awayScore.textProperty());
 
-        homePtsScored.setValueFactory(new SpinnerValueFactory.IntegerSpinnerValueFactory(0,6,0));
-        awayPtsScored.setValueFactory(new SpinnerValueFactory.IntegerSpinnerValueFactory(0,6,0));
+        homePtsScored.setValueFactory(new SpinnerValueFactory.IntegerSpinnerValueFactory(1,6,0));
+        awayPtsScored.setValueFactory(new SpinnerValueFactory.IntegerSpinnerValueFactory(1,6,0));
         homePtsScored.setEditable(true);
         awayPtsScored.setEditable(true);
 
