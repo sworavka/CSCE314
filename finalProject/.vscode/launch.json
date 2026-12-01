@@ -3,7 +3,7 @@
     "configurations": [
         {
             "type": "java",
-            "name": "Run Fx",
+            "name": "Run Scoreboard",
             "request": "launch",
             "mainClass": "app.App",
             "vmArgs": [

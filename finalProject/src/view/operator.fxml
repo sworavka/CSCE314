@@ -8,20 +8,20 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
    <top>
       <HBox>
          <children>
-            <Label alignment="CENTER" text="Home Team:" />
+            <Label text="Home Team:" />
             <TextField fx:id="homeBox" />
-            <Label alignment="CENTER" text="Away Team:" />
+            <Label text="Away Team:" />
             <TextField fx:id="awayBox" />
             <Button mnemonicParsing="false" onAction="#handleSetTeamNames" text="Set" />
          </children>
       </HBox>
    </top>
    <center>
-      <HBox BorderPane.alignment="CENTER">
+      <HBox>
          <children>
             <VBox prefHeight="-1.0" prefWidth="-1.0">
                <children>
