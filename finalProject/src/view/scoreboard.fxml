@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="-1.0" prefWidth="-1.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <center>
+      <HBox prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
+         <children>
+            <VBox prefHeight="-1.0" prefWidth="-1.0">
+               <children>
+                  <Label fx:id="SBHomeLabel" text="Home" />
+                  <Label fx:id="SBHomeScore" text="0" />
+               </children>
+            </VBox>
+            <VBox prefHeight="-1.0" prefWidth="-1.0">
+               <children>
+                  <Label fx:id="SBAwayLabel" text="Guest" />
+                  <Label fx:id="SBAwayScore" text="0" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </center>
+</BorderPane>

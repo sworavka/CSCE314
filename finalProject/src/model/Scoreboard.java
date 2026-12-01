@@ -104,11 +104,8 @@ public class Scoreboard {
     }
 
     public String getLastOperation(){
-        if (history.isEmpty()){
-            return "History clear";
-        } else {
-            return history.peek().toString();
-        }
+        Command lastCommand = history.peekFirst();
+        return lastCommand == null ? "Log empty" : lastCommand.toString();
     }
 
     private interface Command {
