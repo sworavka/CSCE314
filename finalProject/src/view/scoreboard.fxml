@@ -11,13 +11,15 @@
          <children>
             <VBox prefHeight="-1.0" prefWidth="-1.0">
                <children>
-                  <Label fx:id="SBHomeLabel" text="Home" />
+                  <Label text="Home" />
+                  <Label fx:id="SBHomeLabel" text="-" />
                   <Label fx:id="SBHomeScore" text="0" />
                </children>
             </VBox>
             <VBox prefHeight="-1.0" prefWidth="-1.0">
                <children>
-                  <Label fx:id="SBAwayLabel" text="Guest" />
+                  <Label text="Guest" />
+                  <Label fx:id="SBAwayLabel" text="-" />
                   <Label fx:id="SBAwayScore" text="0" />
                </children>
             </VBox>
