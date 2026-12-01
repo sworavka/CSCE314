@@ -1,11 +1,8 @@
 {
-    "java.project.referencedLibraries": {
-        "include": [
-            "lib/**/*.jar",
-            "javafx-sdk-27.0.1.1/lib/*.jar",
-            "~/Code/CSCE314/finalProject/javafx-sdk-27.0.1.1/lib/*.jar"
-        ],
-        "exclude": []
-    },
     "java.project.sourcePaths": ["src"],
+    "java.project.resourceFilters": ["node_modules", "\\.git", "javafx-sdk-27"],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "javafx-sdk/lib/javafx.*.jar"
+    ]
 }
