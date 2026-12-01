@@ -69,16 +69,27 @@
       </HBox>
    </center>
    <bottom>
-      <HBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0" spacing="5.0" BorderPane.alignment="CENTER">
+      <VBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
          <children>
-            <Label styleClass="op-text" text="Last Operation:" />
-            <Label fx:id="lastOp" styleClass="op-text" text="None" />
-            <Button mnemonicParsing="false" onAction="#handleUndo" styleClass="op-button" text="Undo" />
-            <Button mnemonicParsing="false" onAction="#handleReset" styleClass="op-button" text="Reset" />
+            <HBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0" spacing="5.0">
+               <children>
+                  <Label styleClass="op-text" text="Last Operation:" />
+                  <Label fx:id="lastOp" styleClass="op-text" text="None" />
+                  <Button mnemonicParsing="false" onAction="#handleUndo" styleClass="op-button" text="Undo" />
+                  <Button mnemonicParsing="false" onAction="#handleReset" styleClass="op-button" text="Reset" />
+               </children>
+               <padding>
+                  <Insets top="5.0" />
+               </padding>
+            </HBox>
+            <Label fx:id="errorBox" styleClass="error-box" text="All clear.">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin></Label>
          </children>
-         <padding>
-            <Insets top="5.0" />
-         </padding>
-      </HBox>
+      </VBox>
    </bottom>
 </BorderPane>

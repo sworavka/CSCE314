@@ -1,6 +1,7 @@
 package app;
 
 import javafx.application.Application;
+import javafx.css.PseudoClass;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -15,6 +16,8 @@ import model.Scoreboard;
 
 public class App extends Application {
 
+    private static final PseudoClass ERROR = PseudoClass.getPseudoClass("error");
+
     private Scoreboard scoreboard = new Scoreboard();
 
     @FXML
@@ -28,6 +31,9 @@ public class App extends Application {
 
     @FXML
     private Label awayScore;
+
+    @FXML 
+    private Label errorBox;
 
     @FXML
     private TextField homeBox;
@@ -102,8 +108,9 @@ public class App extends Application {
             scoreboard.setTeamNames(homeTeamName, awayTeamName);
             homeLabel.setText(homeTeamName);
             awayLabel.setText(awayTeamName);
+            clearError();
         } catch (IllegalArgumentException e) {
-            System.err.println("Error: " + e.getMessage());
+            showError(e.getMessage());
         }
         refreshLastOp();
     }
@@ -114,8 +121,9 @@ public class App extends Application {
         try{
             scoreboard.addPointsToHome(homePts);
             homeScore.setText(String.valueOf(scoreboard.getHomeScore()));
-        } catch (IllegalArgumentException e) {
-            System.err.println("Error: " + e.getMessage());
+            clearError();
+        } catch (IllegalArgumentException | IllegalStateException e) {
+            showError(e.getMessage());
         }
         refreshLastOp();
     }
@@ -126,8 +134,9 @@ public class App extends Application {
         try{
             scoreboard.addPointsToAway(awayPts);
             awayScore.setText(String.valueOf(scoreboard.getAwayScore()));
-        } catch (IllegalArgumentException e) {
-            System.err.println("Error: " + e.getMessage());
+            clearError();
+        } catch (IllegalArgumentException | IllegalStateException e) {
+            showError(e.getMessage());
         }
         refreshLastOp();
     }
@@ -138,8 +147,9 @@ public class App extends Application {
             scoreboard.undoLast();
             homeScore.setText(String.valueOf(scoreboard.getHomeScore()));
             awayScore.setText(String.valueOf(scoreboard.getAwayScore()));
+            clearError();
         } catch (IllegalStateException e) {
-            System.err.println("Error: " + e.getMessage());
+            showError(e.getMessage());
         }
         refreshLastOp();
     }
@@ -150,10 +160,23 @@ public class App extends Application {
             scoreboard.clearGame();
             homeScore.setText(String.valueOf(scoreboard.getHomeScore()));
             awayScore.setText(String.valueOf(scoreboard.getAwayScore()));
+            clearError();
         } catch (IllegalStateException e) {
-            System.err.println("Error: " + e.getMessage());
+            showError(e.getMessage());
         }
         refreshLastOp();
+    }
+
+    @FXML
+    private void showError(String message) {
+        errorBox.setText(message);
+        errorBox.pseudoClassStateChanged(ERROR, true);
+    }
+
+    @FXML
+    private void clearError() {
+        errorBox.setText("All clear.");
+        errorBox.pseudoClassStateChanged(ERROR, false);
     }
 
     @FXML
