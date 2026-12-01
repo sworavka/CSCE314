@@ -13,6 +13,19 @@
                 "javafx.controls,javafx.fxml",
                 "--enable-native-access=javafx.graphics"
             ]
+        },
+        {
+            "type": "java",
+            "name": "Run JUnit Tests",
+            "request": "launch",
+            "mainClass": "org.junit.platform.console.ConsoleLauncher",
+            "console": "integratedTerminal",
+            "args": [
+                "execute",
+                "--scan-class-path",
+                "--fail-if-no-tests",
+                "--disable-banner"
+            ]
         }
     ]
 }
