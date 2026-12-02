@@ -1,6 +1,10 @@
 @font-face {
     font-family: 'Pixelify Sans Medium';
-    src: url('fonts/PixelifySans.ttf');
+    src: url('PixelifySans.ttf');
+}
+@font-face {
+    font-family: 'Alfa Slab One';
+    src: url('AlfaSlabOne-Regular.ttf');
 }
 .bg {
     -fx-background-color: indigo;
@@ -74,6 +78,7 @@
     -fx-background-color: black;
 }
 .stadium-name {
+    -fx-font-family: 'Alfa Slab One';
     -fx-font-size: 36px;
     -fx-font-weight: bold;
     -fx-text-fill: ivory;
