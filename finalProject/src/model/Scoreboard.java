@@ -14,18 +14,22 @@ public class Scoreboard {
     public Scoreboard(){}
 
     public void setTeamNames(String home, String away){
+        if(home == null || away == null){
+            throw new IllegalArgumentException("Team names cannot be null.");
+        }
         home = home.trim();
         away = away.trim();
-        if((home == null || away == null)||(home.isEmpty() || away.isEmpty())){
+
+        if(home.isEmpty() || away.isEmpty()){
             throw new IllegalArgumentException("Team names cannot be empty.");
-        }else if(home.equals(away)){
-            throw new IllegalArgumentException("Team names cannot be the same.");
-        }else if(home.length() > 20 || away.length() > 20){
-            throw new IllegalArgumentException("Team names cannot exceed 20 characters.");
-        }else{
-            homeTeamName = home;
-            awayTeamName = away;
         }
+        if(home.equals(away)){
+            throw new IllegalArgumentException("Team names cannot be the same.");
+        }
+        home = home.substring(0, Math.min(home.length(), 20));
+        away = away.substring(0, Math.min(away.length(), 20));
+        homeTeamName = home;
+        awayTeamName = away;
     }
 
     public String getHomeTeamName(){

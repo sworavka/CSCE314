@@ -11,6 +11,8 @@ import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.scene.control.Spinner;
 import javafx.scene.control.SpinnerValueFactory;
+import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 import javafx.stage.Stage;
 import model.Scoreboard;
 
@@ -19,6 +21,8 @@ public class App extends Application {
     private static final PseudoClass ERROR = PseudoClass.getPseudoClass("error");
 
     private Scoreboard scoreboard = new Scoreboard();
+    private Stage operatorStage;
+    private Stage scoreboardStage;
 
     @FXML
     private TextField awayBox;
@@ -83,19 +87,22 @@ public class App extends Application {
         awayPtsScored.setEditable(true);
 
         Scene sceneSB = new Scene(rootSB);
+        sceneSB.getStylesheets().add(getClass().getResource("/view/styles.css").toExternalForm());
         Scene sceneOP = new Scene(rootOP);
-        stage.setTitle("Operator View");
-        stage.setScene(sceneOP);
-        stage.show();
-        stage.setMinWidth(stage.getWidth());
-        stage.setMinHeight(stage.getHeight());
-
-        Stage SBStage = new Stage();
-        SBStage.setTitle("Scoreboard");
-        SBStage.setScene(sceneSB);
-        SBStage.show();
-        SBStage.setMinWidth(SBStage.getWidth());
-        SBStage.setMinHeight(SBStage.getHeight());
+        sceneOP.getStylesheets().add(getClass().getResource("/view/styles.css").toExternalForm());
+        operatorStage = stage;
+        operatorStage.setTitle("Operator View");
+        operatorStage.setScene(sceneOP);
+        operatorStage.show();
+        operatorStage.setMinWidth(operatorStage.getWidth());
+        operatorStage.setMinHeight(operatorStage.getHeight());
+        
+        scoreboardStage = new Stage();
+        scoreboardStage.setTitle("Scoreboard");
+        scoreboardStage.setScene(sceneSB);
+        scoreboardStage.show();
+        scoreboardStage.setMinWidth(scoreboardStage.getWidth());
+        scoreboardStage.setMinHeight(scoreboardStage.getHeight());
 
         refreshLastOp();
     }
@@ -113,6 +120,8 @@ public class App extends Application {
             showError(e.getMessage());
         }
         refreshLastOp();
+        operatorStage.sizeToScene();
+        scoreboardStage.sizeToScene();
     }
 
     @FXML 
@@ -126,6 +135,8 @@ public class App extends Application {
             showError(e.getMessage());
         }
         refreshLastOp();
+        operatorStage.sizeToScene();
+        scoreboardStage.sizeToScene();
     }
 
     @FXML 
@@ -139,6 +150,8 @@ public class App extends Application {
             showError(e.getMessage());
         }
         refreshLastOp();
+        operatorStage.sizeToScene();
+        scoreboardStage.sizeToScene();
     }
 
     @FXML 
@@ -152,6 +165,8 @@ public class App extends Application {
             showError(e.getMessage());
         }
         refreshLastOp();
+        operatorStage.sizeToScene();
+        scoreboardStage.sizeToScene();
     }
 
     @FXML 
@@ -165,6 +180,8 @@ public class App extends Application {
             showError(e.getMessage());
         }
         refreshLastOp();
+        operatorStage.sizeToScene();
+        scoreboardStage.sizeToScene();
     }
 
     @FXML

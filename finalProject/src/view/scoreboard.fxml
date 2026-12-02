@@ -2,41 +2,74 @@
 
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.BorderPane?>
-<?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
 <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="-1.0" prefWidth="-1.0" styleClass="bg" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
-   <center>
-      <HBox prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
+   <left>
+      <VBox alignment="CENTER_LEFT" prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
          <children>
-            <VBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0">
-               <children>
-                  <Label styleClass="role-label" text="Home" />
-                  <Label fx:id="SBHomeLabel" styleClass="team-name" text="-" />
-                  <Label fx:id="SBHomeScore" styleClass="score-value" text="0" />
-               </children>
-               <opaqueInsets>
-                  <Insets />
-               </opaqueInsets>
+            <Label styleClass="role-label" text="Home" />
+            <Label fx:id="SBHomeLabel" styleClass="team-name" text="-">
                <padding>
-                  <Insets right="10.0" />
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
                </padding>
-            </VBox>
-            <VBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0">
-               <children>
-                  <Label styleClass="role-label" text="Guest" />
-                  <Label fx:id="SBAwayLabel" alignment="CENTER" styleClass="team-name" text="-" />
-                  <Label fx:id="SBAwayScore" styleClass="score-value" text="0" />
-               </children>
-               <opaqueInsets>
-                  <Insets />
-               </opaqueInsets>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin></Label>
+            <Label fx:id="SBHomeScore" styleClass="score-value" text="0">
                <padding>
-                  <Insets left="10.0" />
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
                </padding>
-            </VBox>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin></Label>
          </children>
-      </HBox>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <padding>
+            <Insets right="10.0" />
+         </padding>
+      </VBox>
+   </left>
+   <right>
+      <VBox alignment="CENTER_RIGHT" prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label styleClass="role-label" text="Guest" />
+            <Label fx:id="SBAwayLabel" alignment="CENTER" styleClass="team-name" text="-">
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin></Label>
+            <Label fx:id="SBAwayScore" styleClass="score-value" text="0">
+               <padding>
+                  <Insets bottom="5.0" left="15.0" right="15.0" top="5.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin></Label>
+         </children>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <padding>
+            <Insets left="10.0" />
+         </padding>
+      </VBox>
+   </right>
+   <center>
+      <ImageView fitHeight="120.0" fitWidth="120.0" preserveRatio="true">
+         <image>
+            <Image url="@images/panther.png" />
+         </image>
+      </ImageView>
    </center>
+   <top>
+      <Label styleClass="stadium-name" stylesheets="@styles.css" text="Panther Stadium" BorderPane.alignment="CENTER" />
+   </top>
 </BorderPane>
