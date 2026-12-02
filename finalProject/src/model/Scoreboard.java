@@ -14,7 +14,9 @@ public class Scoreboard {
     public Scoreboard(){}
 
     public void setTeamNames(String home, String away){
-        if((home == null || away == null)||(home.trim().isEmpty() || away.trim().isEmpty())){
+        home = home.trim();
+        away = away.trim();
+        if((home == null || away == null)||(home.isEmpty() || away.isEmpty())){
             throw new IllegalArgumentException("Team names cannot be empty.");
         }else if(home.equals(away)){
             throw new IllegalArgumentException("Team names cannot be the same.");
