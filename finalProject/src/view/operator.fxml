@@ -126,7 +126,4 @@
          </image>
       </ImageView>
    </center>
-   <top>
-      <Label styleClass="stadium-name" stylesheets="@styles.css" text="Panther Stadium" BorderPane.alignment="CENTER" />
-   </top>
 </BorderPane>
