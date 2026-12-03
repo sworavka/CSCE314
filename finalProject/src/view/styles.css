@@ -1,10 +1,10 @@
 @font-face {
     font-family: 'Pixelify Sans Medium';
-    src: url('Fonts/PixelifySans.ttf');
+    src: url('fonts/PixelifySans.ttf');
 }
 @font-face {
     font-family: 'Alfa Slab One';
-    src: url('Fonts/AlfaSlabOne-Regular.ttf');
+    src: url('fonts/AlfaSlabOne-Regular.ttf');
 }
 .bg {
     -fx-background-color: indigo;
