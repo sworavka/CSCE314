@@ -29,36 +29,6 @@
          </children>
       </HBox>
    </top>
-   <bottom>
-      <VBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
-         <children>
-            <Label fx:id="errorBox" alignment="CENTER" maxWidth="Infinity" styleClass="error-box" text="All clear." wrapText="true">
-               <opaqueInsets>
-                  <Insets />
-               </opaqueInsets>
-               <VBox.margin>
-                  <Insets top="10.0" />
-               </VBox.margin></Label>
-            <HBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0" spacing="5.0">
-               <children>
-                  <Button mnemonicParsing="false" onAction="#handleReset" styleClass="op-button" text="Reset">
-                     <HBox.margin>
-                        <Insets right="10.0" />
-                     </HBox.margin></Button>
-                  <Label styleClass="op-text" text="Last Operation:" />
-                  <Label fx:id="lastOp" styleClass="op-text" text="None" />
-                  <Button mnemonicParsing="false" onAction="#handleUndo" styleClass="op-button" text="Undo">
-                     <HBox.margin>
-                        <Insets left="10.0" />
-                     </HBox.margin></Button>
-               </children>
-               <VBox.margin>
-                  <Insets top="10.0" />
-               </VBox.margin>
-            </HBox>
-         </children>
-      </VBox>
-   </bottom>
    <left>
       <VBox alignment="CENTER_LEFT" prefHeight="-1.0" prefWidth="-1.0" spacing="5.0" BorderPane.alignment="CENTER">
          <children>
@@ -126,4 +96,34 @@
          </image>
       </ImageView>
    </center>
+   <bottom>
+      <VBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="errorBox" alignment="CENTER" maxWidth="Infinity" styleClass="error-box" text="All clear." wrapText="true">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin></Label>
+            <HBox alignment="CENTER" prefHeight="-1.0" prefWidth="-1.0" spacing="5.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#handleReset" styleClass="op-button" text="Reset">
+                     <HBox.margin>
+                        <Insets right="10.0" />
+                     </HBox.margin></Button>
+                  <Label styleClass="op-text" text="Last Operation:" />
+                  <Label fx:id="lastOp" styleClass="op-text" text="None" />
+                  <Button mnemonicParsing="false" onAction="#handleUndo" styleClass="op-button" text="Undo">
+                     <HBox.margin>
+                        <Insets left="10.0" />
+                     </HBox.margin></Button>
+               </children>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </HBox>
+         </children>
+      </VBox>
+   </bottom>
 </BorderPane>
